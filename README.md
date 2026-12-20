@@ -76,15 +76,15 @@ Get-FileHash -Algorithm SHA256 -Path .\*.img | Format-List Path,Hash
 
 How to install from hiretsume for Windows:
 
-Download the official firmware installer 2.0.1.7 from Atari age
-Extract the .exe you downloaded.
-Install Python 3 (3.9 is available in the windows store.
-Copy the python script to the extracted folder.
-Open terminal or cmd in the folder where the firmware and script are
-Run "python3 patch_atari_usb_menu.py Atari_Firmware.img patched.img"
-Delete "Atari_Firmware.img" and rename "patched.img" to "Atari_Firmware.img"
-Run the updater exe in the folder and update the console like normal
-Setup your usb and plug it all in.
+1) Download the official firmware installer 2.0.1.7 from Atari age.
+2) Extract the .exe you downloaded.
+3) Install Python 3 (3.9 is available in the windows store.
+4) Copy the python script to the extracted folder.
+5) Open terminal or cmd in the folder where the firmware and script are
+6) Run "python3 patch_atari_usb_menu.py Atari_Firmware.img patched.img"
+7) Delete "Atari_Firmware.img" and rename "patched.img" to "Atari_Firmware.img"
+8) Run the updater exe in the folder and update the console like normal
+9) Setup your usb and plug it all in.
 
 Basically the same for Mac and Linux, just learn how to install python.
 
