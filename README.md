@@ -16,41 +16,59 @@ If you brick your console, that's on your head for trusting a stranger on the In
 
 Follow hiretsume's guide how to install python, and how to flash. I've personally found that when using the app to flash in Windows, just follow the on screen guide, and do what it tells you to do, but listening out for USB connect/disconnect sounds, and and not holding the switches any longer than needed. If you hear a "be-ding", you've held the switches long enough.
 
-TL;DR – Controls
-USB Menu
-- Up / Down — Navigate games and folders.
-- Left / Right — Skip pages.
-- Fire — Open folder or launch game.
-- .. — Go back one folder.
-- Up + Fire  — on the top folder at the root - Open settings.
-- SELECT — Launch cartridge.
-- RESET — Open settings.
-- Reboot Console — Press Fire twice to confirm.
+## TL;DR – Controls
 
-Startup
-- Cartridge Priority enabled — Automatically boot an inserted cartridge.
-- Hold any Fire button or SELECT during startup — Bypass cartridge priority and enter the USB menu.
+### USB Menu
 
-In-Game
-- Hold SELECT + RESET for 2 seconds — Return to USB menu during USB gameplay.
-- Hold Fire 1 for 3 seconds with the joystick centred — Open Pause when Couch Compliant is enabled.
-- Up / Down + Fire — Navigate and confirm pause menu options.
-- Either controller can operate the pause menu.
+| Control | Action |
+| --- | --- |
+| Up / Down | Navigate games and folders |
+| Left / Right | Skip pages |
+| Fire | Open folder or launch game |
+| `..` | Go back one folder |
+| Up + Fire | Open settings |
+| SELECT | Launch cartridge |
+| RESET | Open settings |
+| Reboot Console | Press Fire twice to confirm |
 
-Couch Compliant Settings
-- Disabled — No pause shortcut.
-- P1 — Player 1 only.
-- P2 — Player 2 only.
-- P1 or P2 — Either player independently.
-- P1 and P2 — Both players simultaneously for three seconds.
+### Startup
 
-Atari 5200
-- Fire 1 / Fire 2 — Primary and secondary triggers.
-- SELECT + Fire — Secondary trigger on a one-button joystick.
-- Tap SELECT — Show or hide virtual keypad.
-- Hold SELECT for 1 second — Pause where supported.
-- RESET — START.
-- Player 1 — Operates the virtual keypad.
+| Control | Action |
+| --- | --- |
+| Cartridge Priority enabled | Automatically boot an inserted cartridge |
+| Hold any Fire button or SELECT | Bypass cartridge priority and open USB menu |
+
+### In-Game
+
+| Control | Action |
+| --- | --- |
+| Hold SELECT + RESET for 2 seconds | Return to USB menu during USB gameplay |
+| Hold Fire 1 for 3 seconds with stick centred | Open Pause when Couch Compliant is enabled |
+| Up / Down | Navigate pause menu |
+| Fire | Confirm selection |
+
+Either controller can operate the pause menu.
+
+### Couch Compliant Settings
+
+| Setting | Action |
+| --- | --- |
+| Disabled | No pause shortcut |
+| P1 | Player 1 only |
+| P2 | Player 2 only |
+| P1 or P2 | Either player independently |
+| P1 and P2 | Both players simultaneously for 3 seconds |
+
+### Atari 5200
+
+| Control | Action |
+| --- | --- |
+| Fire 1 / Fire 2 | Primary and secondary triggers |
+| SELECT + Fire | Secondary trigger on a one-button joystick |
+| Tap SELECT | Show or hide virtual keypad |
+| Hold SELECT for 1 second | Pause where supported |
+| RESET | START |
+| Player 1 | Operates the virtual keypad |
 
 The following is AI slop as well!
 
