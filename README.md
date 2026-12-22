@@ -1,4 +1,4 @@
-# Atari 2600+ patcher USB v1.2.20 
+# Atari 2600+ Woodgrain patcher USB v1.2.20 
 
 I want to be honest upfront!
 
