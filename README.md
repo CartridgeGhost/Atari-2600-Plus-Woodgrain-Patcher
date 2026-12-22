@@ -42,7 +42,6 @@ Follow hiretsume's guide how to install python, and how to flash. I've personall
 
 | Control | Action |
 | --- | --- |
-| Hold SELECT + RESET for 2 seconds | Return to USB menu during USB gameplay |
 | Hold Fire 1 for 3 seconds with stick centred | Open Pause when Couch Compliant is enabled |
 | Up / Down | Navigate pause menu |
 | Fire | Confirm selection |
