@@ -1,4 +1,4 @@
-# Atari 2600+ patcher USB v1.2.1 
+# Atari 2600+ patcher USB v1.2.20 
 
 I want to be honest upfront!
 
@@ -27,12 +27,21 @@ This community release builds on [hiretsume’s original v1.2 patcher](https://g
 > [!WARNING]
 > Use only with the original woodgrain 2600+ and the exact firmware listed below. **The Pac-Man Edition, 7800+ and `r` firmware are unsupported. Flashing modified firmware can leave the console unusable. Recovery is unverified. Keep a separate copy of the original updater and firmware.**
 
-## What changed since v1.2
+## What's changed since v1.2.1 to v1.2.20
+
+- **Settings from either controller** — Hold **Up** and press **Fire** in the USB browser at the root, above your top most folder. Either player can change the settings. Choose **Save Changes** to keep them or **Cancel** to return to the browser.
+- **Cartridge Priority** — Enable it to start an inserted cartridge automatically. Leave it disabled to open the USB browser first.
+- **Skip the cartridge once** — Hold **any Fire button** on either controller or the console's **SELECT** switch while powering on. Release it when the USB browser appears. Your Cartridge Priority setting stays the same.
+- **Couch Compliant** — Choose who can pause. Centre the stick or release the D-pad and hold **Fire 1 for three seconds**.
+- **Pause cartridge games** — Leave the USB drive connected to use the same pause menu with standard 2600 and 7800 cartridges.
+- **Reboot Console** — At the bottom of the USB drive's root folder, press **Fire** on **Reboot Console**, then press **Fire** again to confirm. Move away to cancel.
+
+## What changed from v1.2 to v1.2.1
 
 - The console checks for USB storage at boot and opens the browser automatically when it finds a compatible drive.
 - The browser shows folders, matching cover art and a `..` entry to go up one level. It hides `FOUND.000` at the root.
 - The console switches open settings or start a cartridge directly from the browser.
-- An optional Port 2 gesture opens a pause menu while keeping both pads available for normal play.
+- The pause menu lets you use Game Select, reset a game or return to the USB browser from your controller.
 - Atari 5200 support includes an on-screen keypad and a built-in replacement OS.
 
 ## Build the firmware
@@ -40,29 +49,29 @@ This community release builds on [hiretsume’s original v1.2 patcher](https://g
 You need Python 3, the standalone patcher and the clean Atari firmware. The script uses only the Python standard library. It does not download firmware or flash the console.
 
 1. Make a new working folder. Copy the **clean** firmware into it as `Atari_Firmware.img`.
-2. Save the standalone script as `patch_2600plus_v1.2.1.py` in the same folder.
+2. Save the standalone script as `patch_2600plus_v1.2.20.py` in the same folder.
 3. Open a terminal in that folder and run the command for your system.
 
 **Windows PowerShell**
 
 ```powershell
-py -3 .\patch_2600plus_v1.2.1.py .\Atari_Firmware.img
+py -3 .\patch_2600plus_v1.2.20.py .\Atari_Firmware.img
 ```
 
 **Linux or macOS**
 
 ```bash
-python3 ./patch_2600plus_v1.2.1.py ./Atari_Firmware.img
+python3 ./patch_2600plus_v1.2.20.py ./Atari_Firmware.img
 ```
 
-The script checks the input, creates `Atari_2600_USB_MENU_v1.2.1.img` in the same folder and checks the saved result. It refuses to overwrite an existing output file. Always start from clean firmware, including when upgrading from an earlier patch.
+The script checks the input, creates `Atari_2600_USB_MENU_v1.2.20.img` in the same folder and checks the saved result. It refuses to overwrite an existing output file. Always start from clean firmware, including when upgrading from an earlier patch.
 
 ### Verify the image
 
 | File | SHA-256 |
 | --- | --- |
 | Clean 2.0.1.7 non-r input | `94354a6be3683a2ecd3283ee520dca7853730853fee89a7af546eb78dcf69f65` |
-| Patched v1.2.1 output | `040b9522500e7288ff4a15d65c3a6039c4f1f7c0590dee13fad864e438758515` |
+| Patched v1.2.20 output | `5f6d32b7dc4dc22949d53bfbe8297938c5306bf42a03c4b9eec8e260247a2638` |
 
 To check both files in PowerShell, run
 
@@ -74,15 +83,15 @@ Get-FileHash -Algorithm SHA256 -Path .\*.img | Format-List Path,Hash
 
 ### Install
 
-How to install for Windows:
+**Windows installation**
 
 1) Download the official firmware installer 2.0.1.7 from Atari age.
 2) Extract the .exe you downloaded.
-3) Install Python 3 (3.9 is available in the windows store.
+3) Install Python 3.
 4) Copy the python script to the extracted folder.
 5) Open terminal or cmd in the folder where the firmware and script are
-6) Run "py -3 .\patch_2600plus_v1.2.1.py .\Atari_Firmware.img"
-7) Rename "Atari_Firmware.img" to "Atari_Firmware_original.img" and rename "Atari_2600_USB_MENU_v1.2.1.img" to "Atari_Firmware.img"
+6) Run `py -3 .\patch_2600plus_v1.2.20.py .\Atari_Firmware.img` and verify the output against the SHA-256 above.
+7) Rename "Atari_Firmware.img" to "Atari_Firmware_original.img" and rename "Atari_2600_USB_MENU_v1.2.20.img" to "Atari_Firmware.img"
 8) Run the updater exe in the folder and update the console like normal
 9) Setup your usb and plug it all in.
 
@@ -90,7 +99,7 @@ Basically the same for Mac and Linux, just learn how to install python.
 
 Use a separate working copy of Atari’s matching original 2600+ updater. If the updater expects `firmware/Atari_Firmware.img`, rename the old img file, and put a copy of the verified patched image there as Atari_Firmware.img. Follow the instructions supplied with that updater. Keep the clean original elsewhere.
 
-The USB games drive does not need the Python script, firmware IMG or emulator files.
+The USB games drive does not need the Python script, firmware IMG or emulator files. The patcher leaves `Dumper_Firmware.bin` unchanged.
 
 ## Prepare the USB drive
 
@@ -130,19 +139,38 @@ Connect the drive through a USB-C host adapter that also supplies power to the c
 | Left / Right | Move by page |
 | Fire | Open a folder or launch a game |
 | Fire on `..` | Go up one folder |
-| Console SELECT | Switch to the cartridge launcher |
+| Console SELECT | Launch the inserted cartridge |
+| Hold Up and press Fire | Open settings from either controller |
 | Console RESET | Open settings. Save Changes or Cancel returns to the browser |
+| Fire on Reboot Console | Press Fire again to confirm, or move away to cancel. Root folder only. |
 
 During a USB game, hold the **console SELECT and RESET switches together for about two seconds** to exit. Release both when the picture goes black. The browser tries to restore your previous selection.
 
-## Pause menu from Port 2
+## Cartridge Priority and Reboot Console
 
-In the USB browser, tap **RESET**, enable **Couch Compliant** and choose **Save Changes**. It is off by default.
+In the USB browser, hold **Up** and press **Fire**, or tap **RESET** on the console. Set **Cartridge Priority** and choose **Save Changes**.
 
-1. Connect a two-button gamepad (7800) to Port 2.
-2. During a USB game, hold both fire buttons on that pad.
-3. Roll the D-pad through one full clockwise circle within three seconds. For example, press **Up → Right → Down → Left → Up**. Diagonals are fine.
-4. When **PAUSED** appears, release the controls on both pads. Use either controller to move Up or Down, then press and release Fire to confirm.
+- **Disabled** (default) — Start in the USB browser. Press **SELECT** to play an inserted cartridge.
+- **Enabled** — Start the cartridge automatically. With no cartridge inserted, the USB browser opens.
+- **Restart the cartridge from the couch** — Choose **Return to USB Menu** from Pause. Select `..` until you're at the root of the drive, then choose **Reboot Console** and press **Fire** again. Leave the cartridge and writable FAT32 drive connected.
+
+On restart, the console requests a fresh cartridge read first. If the reader reports that it has already supplied the game, the console can use a temporary copy for that reboot. A fresh read always takes priority. Switch the console off before changing cartridges.
+
+The temporary files `.u26-reboot.dat` and `.u26-reboot.once` stay out of the games list. The console normally removes them during the next startup.
+
+## Couch Compliant and the pause menu
+
+Open **Settings**, choose a **Couch Compliant** mode and select **Save Changes**. This replaces the two-button circle gesture from v1.2.1.
+
+- **Disabled** (default) — Turn off the pause shortcut.
+- **P1** — Only Player 1 can open Pause.
+- **P2** — Only Player 2 can open Pause.
+- **P1 or P2** — Either player can open Pause independently.
+- **P1 and P2** — Both players must hold Fire 1 together with both sticks centred for three full seconds.
+
+1. During a game, centre the joystick or release the D-pad.
+2. Hold **Fire 1** for **three seconds**. On a one-button joystick, use its only Fire button.
+3. When **PAUSED** appears, release the controls on both controllers. Either player can move **Up/Down** and press **Fire** to confirm, regardless of who opened Pause.
 
 | Option | Effect |
 | --- | --- |
@@ -152,7 +180,7 @@ In the USB browser, tap **RESET**, enable **Couch Compliant** and choose **Save 
 | **Game Reset** | Send the system’s RESET input. The game determines what happens. |
 | **Return to USB Menu** | Close the game and return to the browser. No automatic save state is created. |
 
-Both pads pass normal input to the game until the circle completes. The game may respond to those inputs. There are no direct Up + Fire shortcuts for SELECT or RESET.
+**Up + Fire** opens settings in the USB browser only. During a game, use **Game Select** or **Game Reset** in the pause menu.
 
 Game Select can cycle variations in games that support the console switch. Multicarts that depend on other hardware or unsupported banking schemes may still fail.
 
@@ -182,7 +210,7 @@ Digital directions cannot reproduce the full range of an analogue 5200 joystick.
 | Flat list with no folders or covers | Remove `u26.list` if present. The legacy fallback list has no artwork or 5200 support and may appear if the folder browser fails to start. |
 | Missing artwork | Check the folder, filename stem, punctuation and image extension. Try a smaller PNG. |
 | Game returns to the browser | Try a known-good uncompressed dump with the correct extension. Inspect the latest game launch in the log. |
-| Pause menu does not open | Check that Couch Compliant is enabled and saved, the two-button pad is in Port 2 and `u26.stock` is absent. Release both buttons before retrying. |
+| Pause menu does not open | Check the saved Couch Compliant mode, leave the USB drive connected and make sure `u26.stock` is absent. Centre the stick and hold Fire 1 for three seconds on the selected controller or controllers. |
 | Output file already exists | Move the earlier output elsewhere or use a fresh working folder. |
 
 For cartridge-only startup, disconnect the drive or create an empty `usbmenu.off` file at its root. Remove the file to restore USB startup.
