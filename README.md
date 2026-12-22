@@ -29,7 +29,7 @@ This community release builds on [hiretsume’s original v1.2 patcher](https://g
 
 ## What's changed since v1.2.1
 
-- **Settings from either controller** — Hold **Up** and press **Fire** in the USB browser. Either player can change the settings. Choose **Save Changes** to keep them or **Cancel** to return to the browser.
+- **Settings from either controller** — Hold **Up** and press **Fire** in the USB browser on your very top folder at the root. Either player can change the settings. Choose **Save Changes** to keep them or **Cancel** to return to the browser.
 - **Cartridge Priority** — Enable it to start an inserted cartridge automatically. Leave it disabled to open the USB browser first.
 - **Skip the cartridge once** — Hold **any Fire button** on either controller or the console's **SELECT** switch while powering on. Release it when the USB browser appears. Your Cartridge Priority setting stays the same.
 - **Couch Compliant** — Choose who can pause. Centre the stick or release the D-pad and hold **Fire 1 for three seconds**. A one-button 2600 joystick works too.
@@ -148,7 +148,7 @@ During a USB game, hold the **console SELECT and RESET switches together for abo
 
 ## Cartridge Priority and Reboot Console
 
-In the USB browser, hold **Up** and press **Fire**, or tap **RESET** on the console. Set **Cartridge Priority** and choose **Save Changes**.
+In the USB browser, hold **Up** and press **Fire** on the very top folder at the root, or tap **RESET** on the console. Set **Cartridge Priority** and choose **Save Changes**.
 
 - **Disabled** (default) — Start in the USB browser. Press **SELECT** to play an inserted cartridge.
 - **Enabled** — Start the cartridge automatically. With no cartridge inserted, the USB browser opens.
