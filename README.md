@@ -26,7 +26,7 @@ Follow hiretsume's guide how to install python, and how to flash. I've personall
 | Left / Right | Skip pages |
 | Fire | Open folder or launch game |
 | `..` | Go back one folder |
-| Up + Fire | Open settings |
+| Up + Fire | *At the top folder of the roon this* Open settings |
 | SELECT | Launch cartridge |
 | RESET | Open settings |
 | Reboot Console | Press Fire twice to confirm |
