@@ -70,8 +70,9 @@ Either controller can operate the pause menu.
 | RESET | START |
 | Player 1 | Operates the virtual keypad |
 
-The following is AI slop as well!
 
+-----
+The following is AI slop as well!
 -----
 
 This is a standalone Python patcher for the **original woodgrain Atari 2600+** running **2.0.1.7**. Browse games by folder, view box art and launch Atari 2600, 5200 and 7800 games from a FAT32 USB drive.
