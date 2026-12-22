@@ -30,7 +30,7 @@ This community release builds on [hiretsume’s original v1.2 patcher](https://g
 ## What's changed since v1.2.1 to v1.2.20
 
 - **Settings from either controller** — Hold **Up** and press **Fire** in the USB browser at the root, above your top most folder. Either player can change the settings. Choose **Save Changes** to keep them or **Cancel** to return to the browser.
-- **Cartridge Priority** — Enable it to start an inserted cartridge automatically. Leave it disabled to open the USB browser first.
+- **Cartridge Priority** — Enable it to start an inserted cartridge automatically from boot. Leave it disabled to open the USB browser first.
 - **Skip the cartridge once** — Hold **any Fire button** on either controller or the console's **SELECT** switch while powering on. Release it when the USB browser appears. Your Cartridge Priority setting stays the same.
 - **Couch Compliant** — Choose who can pause. Centre the stick or release the D-pad and hold **Fire 1 for three seconds**.
 - **Pause cartridge games** — Leave the USB drive connected to use the same pause menu with standard 2600 and 7800 cartridges.
