@@ -26,20 +26,24 @@ USB Menu
 - SELECT — Launch cartridge.
 - RESET — Open settings.
 - Reboot Console — Press Fire twice to confirm.
+
 Startup
 - Cartridge Priority enabled — Automatically boot an inserted cartridge.
 - Hold any Fire button or SELECT during startup — Bypass cartridge priority and enter the USB menu.
+
 In-Game
 - Hold SELECT + RESET for 2 seconds — Return to USB menu during USB gameplay.
 - Hold Fire 1 for 3 seconds with the joystick centred — Open Pause when Couch Compliant is enabled.
 - Up / Down + Fire — Navigate and confirm pause menu options.
 - Either controller can operate the pause menu.
+
 Couch Compliant Settings
 - Disabled — No pause shortcut.
 - P1 — Player 1 only.
 - P2 — Player 2 only.
 - P1 or P2 — Either player independently.
 - P1 and P2 — Both players simultaneously for three seconds.
+
 Atari 5200
 - Fire 1 / Fire 2 — Primary and secondary triggers.
 - SELECT + Fire — Secondary trigger on a one-button joystick.
@@ -47,7 +51,6 @@ Atari 5200
 - Hold SELECT for 1 second — Pause where supported.
 - RESET — START.
 - Player 1 — Operates the virtual keypad.
-
 
 The following is AI slop as well!
 
