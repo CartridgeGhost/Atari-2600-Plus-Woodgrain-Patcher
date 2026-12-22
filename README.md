@@ -1,4 +1,4 @@
-# Atari 2600+ Woodgrain patcher USB v1.2.20 
+# Atari 2600+ patcher USB v1.2.21 
 
 I want to be honest upfront!
 
@@ -27,12 +27,12 @@ This community release builds on [hiretsume’s original v1.2 patcher](https://g
 > [!WARNING]
 > Use only with the original woodgrain 2600+ and the exact firmware listed below. **The Pac-Man Edition, 7800+ and `r` firmware are unsupported. Flashing modified firmware can leave the console unusable. Recovery is unverified. Keep a separate copy of the original updater and firmware.**
 
-## What's changed since v1.2.1 to v1.2.20
+## What's changed since v1.2.1
 
-- **Settings from either controller** — Hold **Up** and press **Fire** in the USB browser at the root, above your top most folder. Either player can change the settings. Choose **Save Changes** to keep them or **Cancel** to return to the browser.
-- **Cartridge Priority** — Enable it to start an inserted cartridge automatically from boot. Leave it disabled to open the USB browser first.
+- **Settings from either controller** — Hold **Up** and press **Fire** in the USB browser. Either player can change the settings. Choose **Save Changes** to keep them or **Cancel** to return to the browser.
+- **Cartridge Priority** — Enable it to start an inserted cartridge automatically. Leave it disabled to open the USB browser first.
 - **Skip the cartridge once** — Hold **any Fire button** on either controller or the console's **SELECT** switch while powering on. Release it when the USB browser appears. Your Cartridge Priority setting stays the same.
-- **Couch Compliant** — Choose who can pause. Centre the stick or release the D-pad and hold **Fire 1 for three seconds**.
+- **Couch Compliant** — Choose who can pause. Centre the stick or release the D-pad and hold **Fire 1 for three seconds**. A one-button 2600 joystick works too.
 - **Pause cartridge games** — Leave the USB drive connected to use the same pause menu with standard 2600 and 7800 cartridges.
 - **Reboot Console** — At the bottom of the USB drive's root folder, press **Fire** on **Reboot Console**, then press **Fire** again to confirm. Move away to cancel.
 
@@ -49,29 +49,29 @@ This community release builds on [hiretsume’s original v1.2 patcher](https://g
 You need Python 3, the standalone patcher and the clean Atari firmware. The script uses only the Python standard library. It does not download firmware or flash the console.
 
 1. Make a new working folder. Copy the **clean** firmware into it as `Atari_Firmware.img`.
-2. Save the standalone script as `patch_2600plus_v1.2.20.py` in the same folder.
+2. Save the standalone script as `patch_2600plus_v1.2.21.py` in the same folder.
 3. Open a terminal in that folder and run the command for your system.
 
 **Windows PowerShell**
 
 ```powershell
-py -3 .\patch_2600plus_v1.2.20.py .\Atari_Firmware.img
+py -3 .\patch_2600plus_v1.2.21.py .\Atari_Firmware.img
 ```
 
 **Linux or macOS**
 
 ```bash
-python3 ./patch_2600plus_v1.2.20.py ./Atari_Firmware.img
+python3 ./patch_2600plus_v1.2.21.py ./Atari_Firmware.img
 ```
 
-The script checks the input, creates `Atari_2600_USB_MENU_v1.2.20.img` in the same folder and checks the saved result. It refuses to overwrite an existing output file. Always start from clean firmware, including when upgrading from an earlier patch.
+The script checks the input, creates `Atari_2600_USB_MENU_v1.2.21.img` in the same folder and checks the saved result. It refuses to overwrite an existing output file. Always start from clean firmware, including when upgrading from an earlier patch.
 
 ### Verify the image
 
 | File | SHA-256 |
 | --- | --- |
 | Clean 2.0.1.7 non-r input | `94354a6be3683a2ecd3283ee520dca7853730853fee89a7af546eb78dcf69f65` |
-| Patched v1.2.20 output | `5f6d32b7dc4dc22949d53bfbe8297938c5306bf42a03c4b9eec8e260247a2638` |
+| Patched v1.2.21 output | `f26c9044fa63b4f1b71c81498057d0c33b4bb70c0c8910f474e7dee24f73d3c9` |
 
 To check both files in PowerShell, run
 
@@ -90,8 +90,8 @@ Get-FileHash -Algorithm SHA256 -Path .\*.img | Format-List Path,Hash
 3) Install Python 3.
 4) Copy the python script to the extracted folder.
 5) Open terminal or cmd in the folder where the firmware and script are
-6) Run `py -3 .\patch_2600plus_v1.2.20.py .\Atari_Firmware.img` and verify the output against the SHA-256 above.
-7) Rename "Atari_Firmware.img" to "Atari_Firmware_original.img" and rename "Atari_2600_USB_MENU_v1.2.20.img" to "Atari_Firmware.img"
+6) Run `py -3 .\patch_2600plus_v1.2.21.py .\Atari_Firmware.img` and verify the output against the SHA-256 above.
+7) Rename "Atari_Firmware.img" to "Atari_Firmware_original.img" and rename "Atari_2600_USB_MENU_v1.2.21.img" to "Atari_Firmware.img"
 8) Run the updater exe in the folder and update the console like normal
 9) Setup your usb and plug it all in.
 
